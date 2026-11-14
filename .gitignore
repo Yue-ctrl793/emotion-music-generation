@@ -1,0 +1,82 @@
+# Operating-system and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Raw and processed datasets are not distributed with this repository.
+data/
+CP-WTC/
+
+# Third-party repositories and experiment bundles
+external/
+archive/
+EMO_Disentangler_Stage2_Colab_Resume_Bundle/
+EMO_Disentangler_Stage2_Colab_Resume_Bundle.zip
+
+# Historical experiment notebooks are retained locally but are not part of
+# the canonical V4 release.
+*.ipynb
+notebooks/
+fluidsynth.wav
+
+# Generated artifacts are reproducible and remain local. Selected figures are
+# copied to docs/assets for documentation.
+outputs/
+
+# Keep only the compact mixed-domain deployment models used by the demo app.
+models/**
+!models/v4/
+models/v4/**
+!models/v4/cross_dataset_baselines/
+models/v4/cross_dataset_baselines/**
+!models/v4/cross_dataset_baselines/mixed/
+models/v4/cross_dataset_baselines/mixed/**
+!models/v4/cross_dataset_baselines/mixed/deployment_train_val/
+!models/v4/cross_dataset_baselines/mixed/deployment_train_val/*
+
+# Historical extractors and one-off Stage 1/Stage 2 experiments are preserved
+# locally for reproducibility but excluded from the public V4 code release.
+src/features/core_midi_extractor_v1.py
+src/features/core_midi_extractor_v2_annotated_key.py
+src/features/compatible_extractor_v3.py
+src/features/print_track_name.py
+src/features/stage2_global_feature_set.py
+
+scripts/add_emotion_labels.py
+scripts/analyze_q1_q3_failures.py
+scripts/check_feature_summary.py
+scripts/evaluate_cp_wtc_arousal_rf.py
+scripts/evaluate_stage2_arousal_rf.py
+scripts/extract_compatible_features_v3.py
+scripts/extract_emopia_features.py
+scripts/extract_emopia_features_v2_annotated_key.py
+scripts/plot_emotion_models_v3.py
+scripts/prepare_stage2_conditioning.py
+scripts/prepare_stage2_conditioning_within_q.py
+scripts/rerank_generated_midi_v4.py
+scripts/score_and_rerank_emo_disentangler.py
+scripts/select_stage2_global_features.py
+scripts/train_emotion_logistic.py
+scripts/train_emotion_models_v3.py
+scripts/train_emotion_random_forest.py
+scripts/train_global_arousal_rf.py
+scripts/train_stage2_global_arousal_rf.py
+
+tests/test_compatible_extractor_v3.py
+tests/test_q_dropout.py
+tests/test_stage2_conditioning_within_q.py
+
+# Local project notes
+PROJECT_AUDIT.md
+

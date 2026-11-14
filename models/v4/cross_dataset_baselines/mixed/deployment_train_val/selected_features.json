@@ -1,0 +1,18 @@
+[
+  "estimated_tempo",
+  "global_note_density_per_sec",
+  "global_onset_density_per_sec",
+  "global_mean_velocity",
+  "global_velocity_std",
+  "global_rhythm_irregularity",
+  "global_mean_pitch",
+  "global_pitch_range",
+  "mode_binary",
+  "estimated_mode_continuous",
+  "global_scale_tone_ratio",
+  "global_polyphony_mean_active",
+  "global_register_spread_mean",
+  "global_pairwise_consonance_mean",
+  "global_pairwise_consonance_std",
+  "global_pairwise_consonance_p10"
+]
